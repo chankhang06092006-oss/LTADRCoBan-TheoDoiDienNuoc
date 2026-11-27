@@ -1,3 +1,4 @@
+//Hoàng Anh - Chức năng: Lưu tạm thời phiên đăng nhập của người dùng
 package com.example.theodoidiennuoc.util;
 
 import android.content.Context;
