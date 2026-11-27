@@ -17,7 +17,7 @@ public class BillDetailActivity extends AppCompatActivity {
 
     private DatabaseHelper db;
     private int billId;
-
+    // Khang: Nhan BILL_ID tu Intent, gan su kien nut quay lai va doi trang thai
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -30,7 +30,7 @@ public class BillDetailActivity extends AppCompatActivity {
         findViewById(R.id.btnTogglePaymentStatus).setOnClickListener(v -> togglePaymentStatus());
         showBillDetails();
     }
-
+    // Khang: Lay hoa don theo BILL_ID va hien thi bien lai chi tiet
     private void showBillDetails() {
         UtilityBill bill = db.getBillById(billId);
 
@@ -72,7 +72,7 @@ public class BillDetailActivity extends AppCompatActivity {
         tvWaterAmount.setText("Tiền nước: " + CurrencyUtils.formatVnd(bill.getWaterAmount()));
         tvGrandTotal.setText("Tổng cộng: " + CurrencyUtils.formatVnd(bill.getTotalAmount()));
     }
-
+    // Khang: Doi trang thai thanh toan trong SQLite va phat Broadcast ve Trang chu
     private void togglePaymentStatus() {
         UtilityBill bill = db.getBillById(billId);
 

@@ -68,7 +68,7 @@ public class HomeActivity extends AppCompatActivity {
     private String selectedPeriod = "Tất cả các kỳ";
     private boolean billReceiverRegistered = false;
 
-    // Receiver nhận thông báo khi hóa đơn được thay đổi ở Activity khác.
+    // Khang: Nhan Broadcast khi hoa don thay doi de tu dong tai lai Trang chu
     private final BroadcastReceiver billUpdatedReceiver = new BroadcastReceiver() {
         @Override
         public void onReceive(Context context, Intent intent) {
@@ -106,7 +106,7 @@ public class HomeActivity extends AppCompatActivity {
         refreshData();
         registerBillUpdatedReceiver();
     }
-
+    // Khang: Dang ky va huy dang ky BroadcastReceiver theo vong doi Activity
     private void registerBillUpdatedReceiver() {
         IntentFilter filter = new IntentFilter(ACTION_BILL_UPDATED);
 
@@ -181,7 +181,7 @@ public class HomeActivity extends AppCompatActivity {
             public void onNothingSelected(android.widget.AdapterView<?> parent) {
             }
         });
-
+// Khang : Bam vao the hoa don -> truyen BILL_ID qua Intent mo man hinh Chi tiet
         listViewBills.setOnItemClickListener((parent, view, position, id) -> {
             BillDisplayItem item = displayBills.get(position);
             Intent intent = new Intent(HomeActivity.this, BillDetailActivity.class);
@@ -215,7 +215,7 @@ public class HomeActivity extends AppCompatActivity {
             tab.setTextColor(0xFF424242);
         }
     }
-
+    // Khang Lam moi du lieu Trang chu (Tong quan, Spinner ky, danh sach the)
     private void refreshData() {
         updateOverview();
         loadPeriods();
@@ -252,7 +252,7 @@ public class HomeActivity extends AppCompatActivity {
         spinnerPeriod.setSelection(position);
     }
 
-    //Khang ..... chức năng : .....
+    //Khang: Lay hoa don tu SQLite, loc theo Tab & ky roi cap nhat len ListView
     private void loadBills() {
         if (displayBills == null) {
             return;

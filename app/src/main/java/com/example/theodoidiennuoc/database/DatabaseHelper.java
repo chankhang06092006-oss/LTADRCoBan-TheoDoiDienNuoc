@@ -140,7 +140,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         cursor.close();
         return account;
     }
-
+    // Khang: Truy van danh sach hoa don theo ma phong va ky/thang
     public ArrayList<UtilityBill> getBills(String roomCode, String period) {
         ArrayList<UtilityBill> bills = new ArrayList<>();
         SQLiteDatabase db = getReadableDatabase();
@@ -165,7 +165,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         cursor.close();
         return bills;
     }
-
+//Khang Lay chi tiet 1 hoa don theo ID
     public UtilityBill getBillById(int billId) {
         SQLiteDatabase db = getReadableDatabase();
         Cursor cursor = db.rawQuery(
@@ -197,7 +197,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         cursor.close();
         return bill;
     }
-
+    // Khang Lay danh sach cac ky/thang nap vao Spinner loc
     public ArrayList<String> getPeriods(String roomCode) {
         ArrayList<String> periods = new ArrayList<>();
         periods.add("Tất cả các kỳ");
@@ -215,7 +215,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         cursor.close();
         return periods;
     }
-
+    // Khang : Doc du lieu tu Cursor SQLite thanh doi tuong UtilityBill
     private UtilityBill readBill(Cursor cursor) {
         return new UtilityBill(
                 cursor.getInt(0),
@@ -268,7 +268,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         return db.insert("bills", null, values);
     }
-
+    // Khang: Cap nhat trang thai Da/Chua thanh toan vao SQLite
     public int updateBillStatus(int billId, String status) {
         ContentValues values = new ContentValues();
         values.put("status", status);
