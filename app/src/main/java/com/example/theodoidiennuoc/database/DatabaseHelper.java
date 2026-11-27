@@ -1,3 +1,4 @@
+//Hoàng Anh - Chức năng: Quản lý dữ liệu người dùng trong app
 package com.example.theodoidiennuoc.database;
 
 import android.content.ContentValues;
