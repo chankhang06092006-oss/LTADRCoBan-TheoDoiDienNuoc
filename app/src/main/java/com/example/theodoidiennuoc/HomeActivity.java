@@ -1,3 +1,4 @@
+//Hoàng Anh - Chức năng: Các chức năng cơ bản trên giao diện Home 
 package com.example.theodoidiennuoc;
 
 import android.app.AlertDialog;
