@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_rounded"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- Ô vuông bên trái chứa icon phân biệt Điện hay Nước -->
+    <FrameLayout
+        android:id="@+id/layoutBillIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_icon_electric">
+
+        <ImageView
+            android:id="@+id/imgBillIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:contentDescription="Icon"
+            android:src="@drawable/ic_electric" />
+    </FrameLayout>
+
+    <!-- 2 dòng bên phải hiển thị số khối/kWh và tổng tiền đúng theo bản vẽ 2.2 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvBillTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Điện kỳ 11/2026 - Tiêu thụ: 180 kWh"
+            android:textColor="#212121"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBillAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tổng tiền: 684.000 đ (Chưa thanh toán)"
+            android:textColor="#424242"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</LinearLayout>

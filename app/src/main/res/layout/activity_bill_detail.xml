@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFFFF" android:orientation="vertical">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="56dp" android:background="#E0E0E0" android:paddingStart="16dp" android:paddingEnd="16dp">
+        <TextView android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center" android:text="‹ Quay lại" android:textColor="#212121" android:textSize="15sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentEnd="true" android:gravity="center" android:text="Chi tiết kỳ ghi" android:textColor="#212121" android:textSize="16sp" android:textStyle="bold"/>
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_hero_card" android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+                <TextView android:id="@+id/tvDetailPeriodRoom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kỳ ghi: Tháng 11/2026 - Phòng P319" android:textColor="#424242" android:textSize="13sp"/>
+                <TextView android:id="@+id/tvDetailTotalAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:text="864.000 đ" android:textColor="#212121" android:textSize="24sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvDetailStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chưa thanh toán" android:textColor="#424242" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_card_white_border" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thông tin điện" android:textColor="#212121" android:textSize="16sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvReceiptElecIndex" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" android:paddingBottom="8dp" android:text="Chỉ số cũ - mới: 1240 - 1420 (180 kWh)" android:textColor="#424242" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvReceiptElecUnitLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Đơn giá điện: 3.800 đ/kWh" android:textColor="#424242" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvReceiptElecAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:paddingBottom="12dp" android:text="Tiền điện: 684.000 đ" android:textColor="#212121" android:textSize="15sp" android:textStyle="bold"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" android:text="Thông tin nước" android:textColor="#212121" android:textSize="16sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvReceiptWaterIndex" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="12dp" android:paddingBottom="8dp" android:text="Chỉ số cũ - mới: 85 - 94 (9 m³)" android:textColor="#424242" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvReceiptWaterUnitLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Đơn giá nước: 20.000 đ/m³" android:textColor="#424242" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvReceiptWaterAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:paddingBottom="12dp" android:text="Tiền nước: 180.000 đ" android:textColor="#212121" android:textSize="15sp" android:textStyle="bold"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                <TextView android:id="@+id/tvReceiptGrandTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:paddingTop="14dp" android:text="Tổng cộng: 864.000 đ" android:textColor="#212121" android:textSize="18sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <Button android:id="@+id/btnTogglePaymentStatus" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="16dp" android:background="@drawable/bg_button_paid" android:text="Đánh dấu đã thanh toán" android:textAllCaps="false" android:textColor="#FFFFFF" android:textStyle="bold" app:backgroundTint="@null"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
