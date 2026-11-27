@@ -5,3 +5,5 @@
 build/
 */build/
 _backup_original/
+
+*.docx
